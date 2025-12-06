@@ -1,0 +1,22 @@
+```python
+import random
+
+random_num = random.randint(1, 100)
+if random_num % 2 == 0:
+    print("Random number is even")
+else:
+    print("Random number is odd")
+
+lst = [1, 2, 3, 4, 5]
+random.shuffle(lst)
+print("Shuffled list:", lst)
+
+random_float = random.uniform(1.5, 5.5)
+print("Random float number:", random_float)
+
+random_string = ''.join(random.choices('abcdefghijklmnopqrstuvwxyz', k=5))
+print("Random string:", random_string)
+
+random_bool = random.choice([True, False])
+print("Random boolean value:", random_bool)
+```
